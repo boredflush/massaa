@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">
+            <h1>FoodExpress</h1>
+        </div>
+
+        <input type="checkbox" id="menu-checkbox" class="menu-checkbox">
+
+        <label for="menu-checkbox" class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav class="menu">
+            <a href="index.html">Home</a>
+            <a href="veículos.html">Veículos</a>
+
+            <div class="dropdown">
+                <a href="#">Categorias ▾</a>
+
+              <div class="dropdown-content">
+                    <a href="#">Sedan</a>
+                    <a href="#">Hatch</a>
+                    <a href="#">SUV</a>
+                </div>
+            </div>
+
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+<main class="pagina-contato">
+
+    <h2>Entre em contato</h2>
+
+    <form class="formulario">
+
+        <div class="campo">
+            <label>Nome</label>
+            <input type="text" required>
+        </div>
+
+        <div class="campo">
+            <label>Email</label>
+            <input type="email" required>
+        </div>
+
+        <div class="campo">
+            <label>Tipo de contato</label>
+
+            <select>
+                <option>Dúvida</option>
+                <option>Pedido</option>
+                <option>Reclamação</option>
+            </select>
+        </div>
+
+        <div class="campo">
+            <label>Mensagem</label>
+            <textarea rows="5"></textarea>
+        </div>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+</main>
+
+<footer class="rodape">
+    <p>© 2026 - FoodExpress</p>
+</footer>
+
+</body>
+</html>
