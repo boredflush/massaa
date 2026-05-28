@@ -102,7 +102,7 @@ background: radial-gradient(circle, #01b7ffe3 13%, #0f7fff 100%, #00d4ff 87%);
     width:80%;
     margin:40px auto;
 
-    background:white;
+    background:linear-gradient(180deg, rgb(171, 255, 255) 0%, rgba(255, 255, 255, 1) 100%);
     border-radius:10px;
 
     display:flex;
@@ -179,7 +179,7 @@ background: linear-gradient(180deg, #020024 0%, #0f0fff 0%, #00d4ff 50%);
 }
 
 .card{
-    background:white;
+    background:linear-gradient(180deg, rgb(171, 255, 255) 0%, rgba(255, 255, 255, 1) 100%);
 
     flex:1;
 
@@ -309,7 +309,8 @@ background: linear-gradient(180deg, #020024 0%, #0f0fff 0%, #00d4ff 50%);
         display: none;
         width: 100%;
         flex-direction: column;
-        background: #e63946;
+        background: #000dff;
+        background: linear-gradient(180deg, #000dff 0%, #bfffd3 100%);;
         margin-top: 20px;
         padding: 20px;
         border-radius: 10px;
